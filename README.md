@@ -17,7 +17,7 @@
 
 ![Let's Connect. Build something great. GitHub, Instagram, Gmail, AquaVision AI live demo.](assets/connect.svg)
 
-[GitHub](https://github.com/oceansaurav222-cloud) · [Instagram — @ashutosh.singh_7_rajput](https://www.instagram.com/ashutosh.singh_7_rajput/) · [AquaVision Live Demo](https://aquavision-ai-beta.vercel.app/) · [Email](mailto:oceansaurav222@gmail.com)
+[Portfolio — ashutoshkumar.is-a.dev](https://ashutoshkumar.is-a.dev/) · [LinkedIn](https://www.linkedin.com/in/ashutosh-kumar-singh-8ab6ba357/) · [GitHub](https://github.com/oceansaurav222-cloud) · [Instagram — @ashutosh.singh_7_rajput](https://www.instagram.com/ashutosh.singh_7_rajput/) · [AquaVision Live Demo](https://aquavision-ai-beta.vercel.app/) · [Email](mailto:oceansaurav222@gmail.com)
 
 Curious by default. Building with intent.
 
